@@ -1,0 +1,84 @@
+{"type": "route_status", "q": "Any service alerts on Route 465?", "gold": ["1039875"], "id": "t000"}
+{"type": "route_status", "q": "Is Route SL1 running normally?", "gold": ["1001815", "1001816", "1024904", "1030394"], "id": "t001"}
+{"type": "route_status", "q": "Is Route 505 running normally?", "gold": ["1027271"], "id": "t002"}
+{"type": "route_status", "q": "Any service alerts on Route 67?", "gold": ["1009729", "1009804", "1046615"], "id": "t003"}
+{"type": "route_status", "q": "Are there problems on Route SL5?", "gold": ["1050209"], "id": "t004"}
+{"type": "route_status", "q": "What's going on with Route 211?", "gold": ["1050378", "1050379"], "id": "t005"}
+{"type": "route_status", "q": "Are there problems on Route 210?", "gold": ["1042451"], "id": "t006"}
+{"type": "route_status", "q": "Is Route 558 running normally?", "gold": ["1014476"], "id": "t007"}
+{"type": "route_status", "q": "Is Route 8 running normally?", "gold": ["1045909", "1050389"], "id": "t008"}
+{"type": "route_status", "q": "What's going on with Route 76?", "gold": ["1009729", "1009804", "1046615"], "id": "t009"}
+{"type": "route_status", "q": "Are there problems on Route 121?", "gold": ["1035250", "1035973", "1045747", "1046898"], "id": "t010"}
+{"type": "route_status", "q": "Any service alerts on Route 39?", "gold": ["1038229"], "id": "t011"}
+{"type": "route_status", "q": "Any service alerts on Route 17?", "gold": ["1001818", "1009001"], "id": "t012"}
+{"type": "route_status", "q": "Are there problems on Route 120?", "gold": ["1035973", "1045747", "1046898"], "id": "t013"}
+{"type": "route_status", "q": "What's going on with Route 714?", "gold": ["1046631"], "id": "t014"}
+{"type": "route_status", "q": "Are there problems on Route 90?", "gold": ["1046371"], "id": "t015"}
+{"type": "route_status", "q": "Any service alerts on Route 80?", "gold": ["1024466", "1049983"], "id": "t016"}
+{"type": "route_status", "q": "What's going on with Route 108?", "gold": ["1001821", "1049000", "1049003", "1049036"], "id": "t017"}
+{"type": "route_status", "q": "What's going on with Green Line D?", "gold": ["1037420"], "id": "t018"}
+{"type": "route_status", "q": "Is Kingston Line running normally?", "gold": ["1030394"], "id": "t019"}
+{"type": "route_status", "q": "What's going on with Fall River/New Bedford Line?", "gold": ["1000004", "1030394", "1049772"], "id": "t020"}
+{"type": "route_status", "q": "Any service alerts on Green Line E?", "gold": ["1026060"], "id": "t021"}
+{"type": "route_status", "q": "Any service alerts on Red Line?", "gold": ["1001818", "1009001", "1009729", "1009804", "1030394", "1032947", "1037418", "1040924", "1041230", "1042451", "1046371", "1046615", "1048937", "1049755", "1050048", "1050295"], "id": "t022"}
+{"type": "route_status", "q": "Any service alerts on Quincy Ferry?", "gold": ["1041722"], "id": "t023"}
+{"type": "route_status", "q": "Are there problems on Blue Line?", "gold": ["1001817", "1001820", "1040249", "1045516", "1045747", "1046898", "1048893"], "id": "t024"}
+{"type": "route_status", "q": "Any service alerts on Providence/Stoughton Line?", "gold": ["1000001", "1030394", "1037421", "1038229", "1045909", "1050387", "1050388"], "id": "t025"}
+{"type": "route_status", "q": "What's going on with Hingham Ferry?", "gold": ["1007353"], "id": "t026"}
+{"type": "route_status", "q": "Are there problems on Framingham/Worcester Line?", "gold": ["1000002", "1029070", "1030394", "1036024", "1038229", "1049067", "1049492", "1049798", "1050367", "1050395"], "id": "t027"}
+{"type": "route_none", "q": "Are there problems on Route 119?", "gold": [], "id": "t028"}
+{"type": "route_none", "q": "Are there problems on Route 100?", "gold": [], "id": "t029"}
+{"type": "route_none", "q": "Are there problems on Route 93?", "gold": [], "id": "t030"}
+{"type": "route_none", "q": "Are there problems on Route 64?", "gold": [], "id": "t031"}
+{"type": "route_none", "q": "Any service alerts on Route 1?", "gold": [], "id": "t032"}
+{"type": "route_none", "q": "Is Route 236 running normally?", "gold": [], "id": "t033"}
+{"type": "route_none", "q": "What's going on with Route 83?", "gold": [], "id": "t034"}
+{"type": "route_none", "q": "What's going on with Route 111?", "gold": [], "id": "t035"}
+{"type": "station_access", "q": "Is the escalator at Alewife working?", "gold": ["1009729", "1009804"], "id": "t036"}
+{"type": "station_access", "q": "Any escalator outages at Andrew?", "gold": ["1001818", "1009001"], "id": "t037"}
+{"type": "station_access", "q": "Any escalator outages at Ashmont?", "gold": ["1041230"], "id": "t038"}
+{"type": "station_access", "q": "Is the elevator at Back Bay working?", "gold": ["1038229"], "id": "t039"}
+{"type": "station_access", "q": "Any escalator outages at Bowdoin?", "gold": ["1001817"], "id": "t040"}
+{"type": "station_access", "q": "Is the escalator at Broadway working?", "gold": ["1050295"], "id": "t041"}
+{"type": "station_access", "q": "Is the escalator at Cambridge St working?", "gold": ["1001817"], "id": "t042"}
+{"type": "station_access", "q": "Is the escalator at Central working?", "gold": ["1050048"], "id": "t043"}
+{"type": "station_access", "q": "Is the escalator at Charles/MGH working?", "gold": ["1040924"], "id": "t044"}
+{"type": "station_access", "q": "Is the escalator at Courthouse working?", "gold": ["1001815", "1001816", "1024904"], "id": "t045"}
+{"type": "station_access", "q": "Is the escalator at Davis working?", "gold": ["1046371"], "id": "t046"}
+{"type": "station_access", "q": "Any elevator outages at East Taunton?", "gold": ["1049772"], "id": "t047"}
+{"type": "station_access", "q": "Any elevator outages at Framingham?", "gold": ["1049067"], "id": "t048"}
+{"type": "station_access", "q": "Is the elevator at Kendall/MIT working?", "gold": ["1049755"], "id": "t049"}
+{"type": "station_access", "q": "Is the elevator at Lansdowne working?", "gold": ["1049798"], "id": "t050"}
+{"type": "station_access", "q": "Any escalator outages at Malden Center?", "gold": ["1001821"], "id": "t051"}
+{"type": "station_access", "q": "Is the escalator at Mass Ave working?", "gold": ["1050048"], "id": "t052"}
+{"type": "station_access", "q": "Is the escalator at Mattapan Line (Lobby) working?", "gold": ["1041230"], "id": "t053"}
+{"type": "station_access", "q": "Any escalator outages at Maverick?", "gold": ["1045747", "1046898"], "id": "t054"}
+{"type": "station_access", "q": "Any elevator outages at Natick Center?", "gold": ["1036024"], "id": "t055"}
+{"type": "station_access", "q": "Is the escalator at Oak Grove working?", "gold": ["1001819"], "id": "t056"}
+{"type": "station_access", "q": "Any escalator outages at Ruggles?", "gold": ["1045909"], "id": "t057"}
+{"type": "station_access", "q": "Any elevator outages at Salem?", "gold": ["1039875"], "id": "t058"}
+{"type": "station_access", "q": "Is the elevator at Salem - Busway working?", "gold": ["1039875"], "id": "t059"}
+{"type": "station_access", "q": "Is the escalator at Savin Hill working?", "gold": ["1048937"], "id": "t060"}
+{"type": "station_access", "q": "Any elevator outages at South Acton?", "gold": ["1033322"], "id": "t061"}
+{"type": "station_access", "q": "Any escalator outages at South Station?", "gold": ["1030394"], "id": "t062"}
+{"type": "station_access", "q": "Is the escalator at South Station - Atlantic Ave @ Summer St working?", "gold": ["1030394"], "id": "t063"}
+{"type": "station_access", "q": "Is the escalator at State working?", "gold": ["1001820", "1040249"], "id": "t064"}
+{"type": "station_access", "q": "Is the elevator at Wonderland working?", "gold": ["1048893"], "id": "t065"}
+{"type": "station_access", "q": "Any elevator outages at Worcester?", "gold": ["1049492"], "id": "t066"}
+{"type": "mode_effect", "q": "Which bus services have detours right now?", "gold": ["1001875", "1022195", "1035250", "1035973", "1047590", "1050378", "1050379", "1050380", "1050381", "1050397"], "id": "t067"}
+{"type": "mode_effect", "q": "Which bus services have delays right now?", "gold": ["1050329", "1050386", "1050389", "1050390", "1050391", "1050392", "1050393", "1050394", "1050398", "1050399", "1050400", "1050401"], "id": "t068"}
+{"type": "mode_effect", "q": "Which commuter rail services have delays right now?", "gold": ["1050373", "1050387", "1050388", "1050395", "1050396"], "id": "t069"}
+{"type": "mode_effect", "q": "Which bus services have stop moves right now?", "gold": ["1001867", "1014476", "1024466", "1027271", "1034144", "1046407", "1047823", "1047898"], "id": "t070"}
+{"type": "mode_effect", "q": "Which bus services have stop closures right now?", "gold": ["1045490", "1045968", "1046071"], "id": "t071"}
+{"type": "mode_effect", "q": "Which subway services have escalator closures right now?", "gold": ["1001817", "1001818", "1001819", "1001820", "1001821", "1009001", "1009729", "1009804", "1030394", "1040249", "1040924", "1041230", "1045747", "1045909", "1046371", "1046898", "1048937", "1050048", "1050295"], "id": "t072"}
+{"type": "route_date", "q": "Will Red Line be affected on December 14?", "gold": ["1001818", "1009001", "1009729", "1009804", "1030394", "1032947", "1037418", "1040924", "1041230", "1042451", "1046371", "1046615", "1048937", "1049755", "1050048", "1050295"], "id": "t073"}
+{"type": "route_date", "q": "Will Orange Line be affected on December 13?", "gold": ["1001814", "1001819", "1001820", "1001821", "1001861", "1037419", "1038229", "1040249", "1045909"], "id": "t074"}
+{"type": "route_date", "q": "Will Green Line B be affected on December 12?", "gold": [], "id": "t075"}
+{"type": "route_date", "q": "Will Blue Line be affected on December 15?", "gold": ["1001817", "1001820", "1040249", "1045516", "1045747", "1046898", "1048893"], "id": "t076"}
+{"type": "route_date", "q": "Will Framingham/Worcester Line be affected on December 13?", "gold": ["1000002", "1029070", "1030394", "1036024", "1038229", "1049067", "1049492", "1049798"], "id": "t077"}
+{"type": "route_date", "q": "Will Route SL4 be affected on December 12?", "gold": ["1050208"], "id": "t078"}
+{"type": "route_date", "q": "Will Route 85 be affected on December 13?", "gold": ["1045909"], "id": "t079"}
+{"type": "route_date", "q": "Will Route SL3 be affected on December 14?", "gold": ["1001815", "1001816", "1024904", "1030394"], "id": "t080"}
+{"type": "route_date", "q": "Will Route 121 be affected on December 15?", "gold": ["1035250", "1035973", "1045747", "1046898"], "id": "t081"}
+{"type": "route_date", "q": "Will Route 108 be affected on December 16?", "gold": ["1001821"], "id": "t082"}
+{"type": "route_date", "q": "Will Route 17 be affected on December 18?", "gold": ["1001818", "1009001"], "id": "t083"}

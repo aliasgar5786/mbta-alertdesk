@@ -1,0 +1,84 @@
+{"id": "t000", "alert_ids": ["1039875"], "answer": "Route 465: Salem Elevator 997 is unavailable [1039875]; no service disruptions.", "tool_calls": 1}
+{"id": "t001", "alert_ids": ["1024904", "1030394", "1001815", "1001816"], "answer": "SL1 runs normally; escalators are out at Courthouse [1024904][1001815][1001816] and South Station [1030394].", "tool_calls": 1}
+{"id": "t002", "alert_ids": ["1027271"], "answer": "Route 505 stops at Washington St @ Prospect St have moved for construction [1027271].", "tool_calls": 1}
+{"id": "t003", "alert_ids": ["1009729", "1009804", "1046615"], "answer": "Route 67: Alewife escalators 353 and 351 are out [1009729][1009804]; west bike cage closes Dec 14 [1046615].", "tool_calls": 1}
+{"id": "t004", "alert_ids": ["1050209"], "answer": "SL5 will be detoured Sat Dec 12 1-6 PM, starting/ending at Tufts Medical Center [1050209].", "tool_calls": 1}
+{"id": "t005", "alert_ids": ["1050378", "1050379"], "answer": "Route 211 is detoured inbound and outbound, skipping 3 stops due to construction [1050378][1050379].", "tool_calls": 1}
+{"id": "t006", "alert_ids": ["1042451"], "answer": "Route 210: Quincy Adams parking is limited to the garage A side [1042451]; no service disruptions.", "tool_calls": 1}
+{"id": "t007", "alert_ids": ["1014476"], "answer": "Route 558: four stops have moved due to construction [1014476].", "tool_calls": 1}
+{"id": "t008", "alert_ids": ["1050389", "1045909"], "answer": "Route 8 has ~20 minute delays due to traffic [1050389]; Ruggles Escalator 136 is also out [1045909].", "tool_calls": 1}
+{"id": "t009", "alert_ids": ["1009729", "1009804", "1046615"], "answer": "Route 76: Alewife escalators 353 and 351 are out [1009729][1009804]; west bike cage closes Dec 14 [1046615].", "tool_calls": 1}
+{"id": "t010", "alert_ids": ["1035250", "1035973", "1045747", "1046898"], "answer": "Route 121 is detoured weekdays 6 AM-3 PM [1035250] and at Day Square until further notice [1035973]; Maverick escalators 433/434 are out [1045747][1046898].", "tool_calls": 1}
+{"id": "t011", "alert_ids": ["1038229"], "answer": "Route 39: Back Bay Elevator 854 is unavailable [1038229].", "tool_calls": 1}
+{"id": "t012", "alert_ids": ["1009001", "1001818"], "answer": "Route 17: Andrew escalators 124 and 123 are unavailable [1009001][1001818].", "tool_calls": 1}
+{"id": "t013", "alert_ids": ["1035973", "1045747", "1046898"], "answer": "Route 120: Day Square construction detour [1035973]; Maverick escalators 433/434 out [1045747][1046898].", "tool_calls": 1}
+{"id": "t014", "alert_ids": ["1046631"], "answer": "Route 714 may be delayed due to sewer construction on Nantasket Ave [1046631].", "tool_calls": 1}
+{"id": "t015", "alert_ids": ["1046371"], "answer": "Route 90: Davis Escalator 337 is unavailable [1046371].", "tool_calls": 1}
+{"id": "t016", "alert_ids": ["1049983", "1024466"], "answer": "Route 80 is detoured Sun Dec 13 9 AM-1 PM [1049983], and the McGrath Hwy @ Poplar St outbound stop is relocated [1024466].", "tool_calls": 1}
+{"id": "t017", "alert_ids": ["1049000", "1049003", "1049036", "1001821"], "answer": "Route 108: Salem St stops at Lebanon, Maplewood and Rockwell close starting Dec 13 [1049000][1049003][1049036]; Malden Center Escalator 312 is out [1001821].", "tool_calls": 1}
+{"id": "t018", "alert_ids": ["1037420"], "answer": "Green Line D: only a Riverside premium parking notice [1037420].", "tool_calls": 1}
+{"id": "t019", "alert_ids": ["1030394"], "answer": "Kingston Line: only South Station Escalator 388 is out [1030394].", "tool_calls": 1}
+{"id": "t020", "alert_ids": ["1030394", "1049772", "1000004"], "answer": "Fall River/New Bedford: East Taunton Elevator 779 is out [1049772], Campello's Riverside Ave entrance is closed [1000004], South Station Escalator 388 out [1030394].", "tool_calls": 1}
+{"id": "t021", "alert_ids": ["1026060"], "answer": "Green Line E: Symphony is closed for accessibility upgrades [1026060].", "tool_calls": 1}
+{"id": "t022", "alert_ids": ["1009001", "1009729", "1009804", "1030394", "1040924", "1041230", "1046371", "1046615", "1048937", "1049755", "1050048", "1050295", "1001818", "1032947", "1037418", "1042451"], "answer": "Red Line has 16 alerts, mostly escalator/elevator outages plus station notices.", "tool_calls": 1}
+{"id": "t023", "alert_ids": ["1041722"], "answer": "Quincy Ferry weekday service is extended through Dec 31 [1041722].", "tool_calls": 2}
+{"id": "t024", "alert_ids": ["1045516", "1040249", "1045747", "1046898", "1048893", "1001817", "1001820"], "answer": "Blue Line: no trains between Orient Heights and Bowdoin Dec 12-20 [1045516], plus escalator/elevator outages at State, Maverick, Wonderland and Bowdoin.", "tool_calls": 1}
+{"id": "t025", "alert_ids": ["1050387", "1050388", "1030394", "1038229", "1045909", "1000001", "1037421"], "answer": "Providence/Stoughton: two trains are running late today [1050387][1050388], plus station/accessibility notices.", "tool_calls": 1}
+{"id": "t026", "alert_ids": ["1007353"], "answer": "Hingham Ferry: allow extra time to park due to dock work [1007353].", "tool_calls": 2}
+{"id": "t027", "alert_ids": ["1050367", "1050395", "1030394", "1038229", "1049067", "1049492", "1000002", "1029070", "1036024", "1049798"], "answer": "Framingham/Worcester: a delay and track change today plus several elevator outages and station notices.", "tool_calls": 1}
+{"id": "t028", "alert_ids": [], "answer": "There are no alerts for Route 119; it appears to be running normally.", "tool_calls": 1}
+{"id": "t029", "alert_ids": [], "answer": "There are no alerts for Route 100; it appears to be running normally.", "tool_calls": 1}
+{"id": "t030", "alert_ids": [], "answer": "There are no alerts for Route 93; it appears to be running normally.", "tool_calls": 1}
+{"id": "t031", "alert_ids": [], "answer": "There are no alerts for Route 64; it appears to be running normally.", "tool_calls": 1}
+{"id": "t032", "alert_ids": [], "answer": "There are no alerts for Route 1; it appears to be running normally.", "tool_calls": 2}
+{"id": "t033", "alert_ids": [], "answer": "There are no alerts for Route 236; it appears to be running normally.", "tool_calls": 1}
+{"id": "t034", "alert_ids": [], "answer": "There are no alerts for Route 83; it appears to be running normally.", "tool_calls": 1}
+{"id": "t035", "alert_ids": [], "answer": "There are no alerts for Route 111; it appears to be running normally.", "tool_calls": 1}
+{"id": "t036", "alert_ids": ["1009729", "1009804"], "answer": "There is an outage at Alewife: [1009729] [1009804] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t037", "alert_ids": ["1009001", "1001818"], "answer": "There is an outage at Andrew: [1009001] [1001818] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t038", "alert_ids": ["1041230"], "answer": "There is an outage at Ashmont: [1041230] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t039", "alert_ids": ["1038229"], "answer": "There is an outage at Back Bay: [1038229] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t040", "alert_ids": ["1001817"], "answer": "There is an outage at Bowdoin: [1001817] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t041", "alert_ids": ["1050295"], "answer": "There is an outage at Broadway: [1050295] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t042", "alert_ids": ["1001817"], "answer": "There is an outage at Cambridge St: [1001817] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t043", "alert_ids": ["1050048"], "answer": "There is an outage at Central: [1050048] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t044", "alert_ids": ["1040924"], "answer": "There is an outage at Charles/MGH: [1040924] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t045", "alert_ids": ["1024904", "1001815", "1001816"], "answer": "There is an outage at Courthouse: [1024904] [1001815] [1001816] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t046", "alert_ids": ["1046371"], "answer": "There is an outage at Davis: [1046371] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t047", "alert_ids": ["1049772"], "answer": "There is an outage at East Taunton: [1049772] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t048", "alert_ids": ["1049067"], "answer": "There is an outage at Framingham: [1049067] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t049", "alert_ids": ["1049755"], "answer": "There is an outage at Kendall/MIT: [1049755] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t050", "alert_ids": ["1049798"], "answer": "There is an outage at Lansdowne: [1049798] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t051", "alert_ids": ["1001821"], "answer": "There is an outage at Malden Center: [1001821] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t052", "alert_ids": ["1050048"], "answer": "There is an outage at Mass Ave: [1050048] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t053", "alert_ids": ["1041230"], "answer": "There is an outage at Mattapan Line (Lobby): [1041230] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t054", "alert_ids": ["1045747", "1046898"], "answer": "There is an outage at Maverick: [1045747] [1046898] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t055", "alert_ids": ["1036024"], "answer": "There is an outage at Natick Center: [1036024] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t056", "alert_ids": ["1001819"], "answer": "There is an outage at Oak Grove: [1001819] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t057", "alert_ids": ["1045909"], "answer": "There is an outage at Ruggles: [1045909] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t058", "alert_ids": ["1039875"], "answer": "There is an outage at Salem: [1039875] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t059", "alert_ids": ["1039875"], "answer": "There is an outage at Salem - Busway: [1039875] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t060", "alert_ids": ["1048937"], "answer": "There is an outage at Savin Hill: [1048937] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t061", "alert_ids": ["1033322"], "answer": "There is an outage at South Acton: [1033322] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t062", "alert_ids": ["1030394"], "answer": "There is an outage at South Station: [1030394] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t063", "alert_ids": ["1030394"], "answer": "There is an outage at South Station - Atlantic Ave @ Summer St: [1030394] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t064", "alert_ids": ["1040249", "1001820"], "answer": "There is an outage at State: [1040249] [1001820] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t065", "alert_ids": ["1048893"], "answer": "There is an outage at Wonderland: [1048893] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t066", "alert_ids": ["1049492"], "answer": "There is an outage at Worcester: [1049492] - the unit(s) are listed as unavailable.", "tool_calls": 1}
+{"id": "t067", "alert_ids": ["1001875", "1022195", "1035250", "1035973", "1047590", "1050378", "1050379", "1050380", "1050381", "1050397"], "answer": "Bus detours active today: SL2 (evenings) [1001875], 220 [1022195], 121 [1035250], 112/120/121 [1035973], 11 [1047590], 211 [1050378][1050379], 217 [1050380][1050381], 91 [1050397].", "tool_calls": 1}
+{"id": "t068", "alert_ids": ["1050329", "1050398", "1050399", "1050386", "1050389", "1050390", "1050391", "1050392", "1050393", "1050394", "1050400", "1050401"], "answer": "Bus delays right now on Routes 16, 75, 47, 104, 8, SL3, 74, 112, 225, 350 and 10 (12 alerts).", "tool_calls": 1}
+{"id": "t069", "alert_ids": ["1050387", "1050373", "1050388", "1050395", "1050396"], "answer": "Commuter rail delays now: Providence (2) [1050387][1050388], Rockport/Newburyport [1050373], Worcester [1050395], Fitchburg [1050396].", "tool_calls": 1}
+{"id": "t070", "alert_ids": ["1001867", "1014476", "1024466", "1027271", "1034144", "1046407", "1047823", "1047898"], "answer": "Bus stop moves in effect today affect routes 77/96, 558, 80/87/88, 505, 45, 66/86, 99 and 112 (8 alerts).", "tool_calls": 1}
+{"id": "t071", "alert_ids": ["1045490", "1045968", "1046071"], "answer": "Bus stop closures in effect today: Broadway @ Dickson St (87/88/89) [1045490], 156 Oak St (59) [1045968], American Legion Hwy @ Revere St (424/426/450/455) [1046071].", "tool_calls": 1}
+{"id": "t072", "alert_ids": ["1009001", "1009729", "1009804", "1030394", "1040249", "1040924", "1041230", "1045747", "1045909", "1046371", "1046898", "1048937", "1050048", "1050295", "1001817", "1001818", "1001819", "1001820", "1001821"], "answer": "19 subway escalator closures are in effect today across Andrew, Alewife, South Station, State, Charles/MGH, Ashmont, Maverick, Ruggles, Davis, Savin Hill, Central, Broadway, Bowdoin, Oak Grove and Malden Center.", "tool_calls": 1}
+{"id": "t073", "alert_ids": ["1009001", "1009729", "1009804", "1030394", "1040924", "1041230", "1046371", "1046615", "1048937", "1049755", "1050048", "1050295", "1001818", "1032947", "1037418", "1042451"], "answer": "On Dec 14 the Red Line has 16 alerts in effect, mostly escalator/elevator outages; no train service disruption.", "tool_calls": 1}
+{"id": "t074", "alert_ids": ["1038229", "1040249", "1045909", "1001814", "1001819", "1001820", "1001821", "1001861", "1037419"], "answer": "On Dec 13 the Orange Line has 9 alerts in effect: escalator/elevator outages and Jackson Square/Oak Grove station notices; no train disruption.", "tool_calls": 1}
+{"id": "t075", "alert_ids": [], "answer": "No alerts affect the Green Line B branch on December 12.", "tool_calls": 1}
+{"id": "t076", "alert_ids": ["1045516", "1040249", "1045747", "1046898", "1048893", "1001817", "1001820"], "answer": "Yes - on Dec 15 there are no Blue Line trains between Orient Heights and Bowdoin (shuttles) [1045516], plus escalator/elevator outages.", "tool_calls": 1}
+{"id": "t077", "alert_ids": ["1030394", "1038229", "1049067", "1049492", "1000002", "1029070", "1036024", "1049798"], "answer": "On Dec 13 the Framingham/Worcester Line has elevator outages and station notices in effect but no train disruption.", "tool_calls": 1}
+{"id": "t078", "alert_ids": ["1050208"], "answer": "Yes - SL4 is detoured Dec 12 from 1-6 PM [1050208].", "tool_calls": 1}
+{"id": "t079", "alert_ids": ["1045909"], "answer": "Route 85 has only the Ruggles Escalator 136 outage on Dec 13 [1045909].", "tool_calls": 1}
+{"id": "t080", "alert_ids": ["1024904", "1030394", "1001815", "1001816"], "answer": "On Dec 14 SL3 has only escalator outages at Courthouse and South Station [1024904][1030394][1001815][1001816].", "tool_calls": 1}
+{"id": "t081", "alert_ids": ["1035250", "1035973", "1045747", "1046898"], "answer": "Yes - Route 121 is detoured on Dec 15 [1035250][1035973]; Maverick escalators are also out [1045747][1046898].", "tool_calls": 1}
+{"id": "t082", "alert_ids": ["1001821"], "answer": "On Dec 16 Route 108 has only the Malden Center Escalator 312 outage [1001821].", "tool_calls": 1}
+{"id": "t083", "alert_ids": ["1009001", "1001818"], "answer": "On Dec 18 Route 17 has only Andrew escalator outages [1009001][1001818].", "tool_calls": 1}

@@ -1,0 +1,40 @@
+{"id": "b000", "type": "route_general", "q": "Any service alerts on the Red Line right now or coming up?", "gold": ["1001818", "1009001", "1009729", "1009804", "1030394", "1032947", "1037418", "1040924", "1041230", "1042451", "1046371", "1046615", "1048937", "1049755", "1050048", "1050295"], "why": "all alerts whose informed_entity names route Red, no date filter"}
+{"id": "b001", "type": "station_accessibility", "q": "Are the escalators at Alewife working? My mom can't do stairs.", "gold": ["1009729", "1009804"], "why": "ESCALATOR_CLOSURE alerts with stops under place-alfcl"}
+{"id": "b002", "type": "route_weekend", "q": "Is the Blue Line running normally this weekend?", "gold": ["1001817", "1001820", "1040249", "1045516", "1045747", "1046898", "1048893"], "why": "Blue alerts whose active_period covers Sat 12/12 or Sun 12/13"}
+{"id": "b003", "type": "nickname_route_today", "q": "anything going on with the Worcester line today?", "gold": ["1000002", "1029070", "1030394", "1036024", "1038229", "1049067", "1049492", "1049798", "1050367", "1050395"], "why": "CR-Worcester alerts covering 2026-12-11"}
+{"id": "b004", "type": "nickname_accessibility", "q": "Which elevators are out on the Framingham/Worcester commuter rail?", "gold": ["1036024", "1038229", "1049067", "1049492", "1049798"], "why": "CR-Worcester alerts with ELEVATOR_CLOSURE/ACCESS_ISSUE effect (South Station escalator excluded)"}
+{"id": "b005", "type": "nickname_route", "q": "Anything I should know about the D branch?", "gold": ["1037420"], "why": "all Green-D alerts"}
+{"id": "b006", "type": "no_alerts", "q": "Is the 1 bus having any problems?", "gold": [], "why": "route 1 has no alerts in snapshot"}
+{"id": "b007", "type": "route_date_effect", "q": "Is the 87 going to be detoured on Sunday?", "gold": ["1049981"], "why": "route 87 DETOUR alerts covering 2026-12-13"}
+{"id": "b008", "type": "station_date", "q": "Can I still get on the C at Kent Street on Monday?", "gold": ["1049737"], "why": "place-kntst alerts covering 2026-12-14"}
+{"id": "b009", "type": "station_general", "q": "Is Symphony station open?", "gold": ["1026060"], "why": "alerts with stops under place-symcl"}
+{"id": "b010", "type": "station_accessibility", "q": "Customer asking: is the elevator at Back Bay working?", "gold": ["1038229"], "why": "elevator/escalator/access alerts with stops under place-bbsta"}
+{"id": "b011", "type": "station_general_multiroute", "q": "Any alerts affecting Ruggles?", "gold": ["1045909", "1050388"], "why": "any alert naming a stop under place-rugg (Orange escalator + Providence train delay passing Ruggles)"}
+{"id": "b012", "type": "station_accessibility", "q": "Which escalators are broken at State?", "gold": ["1001820", "1040249"], "why": "ESCALATOR_CLOSURE alerts with stops under place-state"}
+{"id": "b013", "type": "nickname_route", "q": "How's the Mattapan trolley looking?", "gold": ["1035010", "1041230"], "why": "all route Mattapan alerts"}
+{"id": "b014", "type": "station_accessibility", "q": "I use a wheelchair - any accessibility problems at Ashmont?", "gold": ["1041230"], "why": "elevator/escalator/access alerts at place-asmnl"}
+{"id": "b015", "type": "station_accessibility", "q": "Are the Courthouse escalators fixed yet?", "gold": ["1001815", "1001816", "1024904"], "why": "ESCALATOR_CLOSURE alerts at place-crtst"}
+{"id": "b016", "type": "nickname_route", "q": "Any alerts for the SL1 to the airport?", "gold": ["1001815", "1001816", "1024904", "1030394"], "why": "route 741 (SL1) alerts"}
+{"id": "b017", "type": "route_date", "q": "Is the SL4 running normally Saturday afternoon?", "gold": ["1050208"], "why": "route 751 (SL4) alerts covering 2026-12-12"}
+{"id": "b018", "type": "route_date_effect", "q": "Will the 121 be on detour next Tuesday?", "gold": ["1035250", "1035973"], "why": "route 121 DETOUR alerts covering 2026-12-15"}
+{"id": "b019", "type": "route_date", "q": "Planning to take the Franklin line Monday - anything I should know?", "gold": ["1018209", "1030394", "1038229", "1045909", "1046043"], "why": "CR-Franklin alerts covering 2026-12-14"}
+{"id": "b020", "type": "route_today_effect", "q": "Are Providence trains running late today?", "gold": ["1050387", "1050388"], "why": "CR-Providence DELAY alerts covering 2026-12-11"}
+{"id": "b021", "type": "ferry_today", "q": "is the Lynn ferry running today?", "gold": ["1041722", "1050335"], "why": "Boat-Lynn alerts covering 2026-12-11"}
+{"id": "b022", "type": "ferry_date", "q": "What's happening with the East Boston ferry on Wednesday the 16th?", "gold": ["1041723", "1049753"], "why": "Boat-EastBoston alerts covering 2026-12-16"}
+{"id": "b023", "type": "station_accessibility", "q": "Is the Wonderland elevator out?", "gold": ["1048893"], "why": "elevator/escalator/access alerts at place-wondl"}
+{"id": "b024", "type": "station_general", "q": "Anything going on at Malden Center?", "gold": ["1001821", "1041460"], "why": "alerts with stops under place-mlmnl"}
+{"id": "b025", "type": "route_date", "q": "I ride the 96 on Sunday mornings, any changes this Sunday?", "gold": ["1046371", "1049985"], "why": "route 96 alerts covering 2026-12-13 (Jingle Bell detour + open-ended Davis escalator)"}
+{"id": "b026", "type": "ambiguous_station", "q": "Is anything happening at Harvard?", "gold": ["1041463"], "why": "alerts with stops under place-harsq (Harvard station), not routes named 'Harvard...'"}
+{"id": "b027", "type": "route_date", "q": "Where do I catch the 32 at Forest Hills Tuesday night?", "gold": ["1049966"], "why": "route 32 alerts covering 2026-12-15"}
+{"id": "b028", "type": "ambiguous_station_accessibility", "q": "Is the elevator at Salem station working?", "gold": ["1039875"], "why": "accessibility alerts at commuter rail Salem (place-ER-0168), not Salem St bus stops"}
+{"id": "b029", "type": "ambiguous_station", "q": "Central Square escalators on the Red Line - any outages?", "gold": ["1050048"], "why": "ESCALATOR_CLOSURE at place-cntsq (not Central Avenue on Mattapan)"}
+{"id": "b030", "type": "line_accessibility", "q": "Which Red Line stations have elevator or escalator outages?", "gold": ["1001818", "1009001", "1009729", "1009804", "1030394", "1040924", "1041230", "1046371", "1048937", "1049755", "1050048", "1050295"], "why": "route Red alerts with elevator/escalator/access effect"}
+{"id": "b031", "type": "route_today_effect", "q": "is the 75 running late?", "gold": ["1050392", "1050398"], "why": "route 75 DELAY alerts covering today (two separate alerts)"}
+{"id": "b032", "type": "route_date", "q": "What's the C branch like tomorrow?", "gold": ["1044547", "1044549", "1047083"], "why": "Green-C alerts covering 2026-12-12"}
+{"id": "b033", "type": "no_alerts", "q": "Any issues on the B branch?", "gold": [], "why": "Green-B has no alerts"}
+{"id": "b034", "type": "no_alerts", "q": "Are there any alerts at Porter?", "gold": [], "why": "no alert informs a Porter stop (place-portr not referenced)"}
+{"id": "b035", "type": "no_alerts", "q": "Anything wrong at Park Street?", "gold": [], "why": "no alert informs a Park Street stop (place-pktrm not referenced)"}
+{"id": "b036", "type": "no_alerts", "q": "Lowell line commuter rail - any delays or problems?", "gold": [], "why": "CR-Lowell has no alerts"}
+{"id": "b037", "type": "no_alerts_date_effect", "q": "Are Blue Line trains suspended today?", "gold": [], "why": "Blue suspension starts 2026-12-12; nothing covering today"}
+{"id": "b038", "type": "no_alerts_date", "q": "Will the 74 have delays tomorrow?", "gold": [], "why": "only route 74 alert ends 2026-12-11"}
+{"id": "b039", "type": "no_alerts", "q": "Is the Charlestown ferry running normally?", "gold": [], "why": "Boat-F4 has no alerts"}

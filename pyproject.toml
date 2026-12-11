@@ -1,0 +1,20 @@
+[project]
+name = "alertdesk"
+version = "0.1.0"
+description = "MCP server and agent that answers MBTA service-disruption questions from the V3 alerts API, with a human-approval gate for rider posts and an eval harness."
+requires-python = ">=3.11"
+dependencies = ["mcp>=2.3,<3", "pyyaml>=6"]
+
+[project.optional-dependencies]
+claude = ["anthropic>=2.19"]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["alertdesk*", "evals*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

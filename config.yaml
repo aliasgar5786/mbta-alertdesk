@@ -1,0 +1,12 @@
+# AlertDesk configuration. Secrets stay in environment variables; this file only names them.
+source:
+  mode: snapshot            # snapshot | live
+  snapshot_date: "2026-12-11"
+  api_key_env: MBTA_API_KEY # optional, raises the MBTA rate limit
+approval:
+  required: true            # drafts never publish without `alertdesk.cli approve`
+  webhook_env: ALERTDESK_SLACK_WEBHOOK   # Slack incoming-webhook URL; unset = approve locally only
+  channels: [social, website_banner, stop_signage]
+digest:
+  modes: [subway, light rail, bus, commuter rail, ferry]
+  top_n: 5

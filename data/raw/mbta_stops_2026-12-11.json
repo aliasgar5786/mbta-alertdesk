@@ -1,0 +1,2597 @@
+{
+"254": [
+"W 7th St @ E St",
+null,
+null
+],
+"255": [
+"W 7th St @ F St",
+null,
+null
+],
+"256": [
+"W 7th St @ Dorchester St",
+null,
+null
+],
+"1567": [
+"Blue Hill Ave @ Intervale St",
+null,
+null
+],
+"2312": [
+"Massachusetts Ave @ Wendell St",
+null,
+null
+],
+"2376": [
+"Boston Ave @ Winthrop St",
+null,
+null
+],
+"2379": [
+"College Ave @ Boston Ave",
+null,
+null
+],
+"2380": [
+"College Ave @ Professors Row",
+null,
+null
+],
+"2381": [
+"College Ave @ Powder House Sq",
+null,
+null
+],
+"2553": [
+"N Harvard St @ S Campus Dr",
+null,
+null
+],
+"2575": [
+"Broadway @ Garrison Ave",
+null,
+null
+],
+"2576": [
+"Broadway @ Weston Ave",
+null,
+null
+],
+"2577": [
+"Broadway @ Holland St - Teele Sq",
+null,
+null
+],
+"2579": [
+"Holland St @ Cameron Ave",
+null,
+null
+],
+"2580": [
+"Holland St @ Jay St",
+null,
+null
+],
+"2581": [
+"Holland St @ Dover St",
+null,
+null
+],
+"2582": [
+"Elm St @ Chester St",
+null,
+null
+],
+"2583": [
+"Elm St @ Russell St",
+null,
+null
+],
+"2584": [
+"Elm St @ Beech St",
+null,
+null
+],
+"2586": [
+"Elm St @ Porter Sq Shopping Ctr",
+null,
+null
+],
+"2587": [
+"Elm St @ Mossland St",
+null,
+null
+],
+"2588": [
+"Elm St opp Porter St",
+null,
+null
+],
+"2607": [
+"McGrath Hwy @ Poplar St",
+null,
+null
+],
+"2622": [
+"Elm St @ Porter St",
+null,
+null
+],
+"2623": [
+"Elm St @ Cedar St",
+null,
+null
+],
+"2625": [
+"Elm St @ Hancock St",
+null,
+null
+],
+"2626": [
+"Elm St @ Saint James Ave",
+null,
+null
+],
+"2627": [
+"Elm St @ Cutter Ave",
+null,
+null
+],
+"2628": [
+"Grove St @ Highland Ave",
+null,
+null
+],
+"2631": [
+"Holland St @ Simpson Ave",
+null,
+null
+],
+"2632": [
+"Holland St opp Cameron Ave",
+null,
+null
+],
+"2634": [
+"Broadway @ Curtis St",
+null,
+null
+],
+"2635": [
+"Broadway @ Dickson St",
+null,
+null
+],
+"2636": [
+"Broadway @ North St",
+null,
+null
+],
+"2637": [
+"Clarendon Hill Busway",
+null,
+null
+],
+"2659": [
+"McGrath Hwy @ Alston St",
+null,
+null
+],
+"2660": [
+"Highland Ave @ Medford St",
+null,
+null
+],
+"2661": [
+"Highland Ave @ Walnut St",
+null,
+null
+],
+"2662": [
+"Highland Ave opp Putnam St",
+null,
+null
+],
+"2664": [
+"Highland Ave @ School St",
+null,
+null
+],
+"2665": [
+"125 Highland Ave",
+null,
+null
+],
+"2666": [
+"Highland Ave @ Central St",
+null,
+null
+],
+"2667": [
+"Highland Ave @ Benton Rd",
+null,
+null
+],
+"2668": [
+"Highland Ave @ Lowell St",
+null,
+null
+],
+"2669": [
+"235 Highland Ave",
+null,
+null
+],
+"2670": [
+"263 Highland Ave",
+null,
+null
+],
+"2671": [
+"Highland Ave @ Cedar St",
+null,
+null
+],
+"2672": [
+"Highland Ave @ Cherry St",
+null,
+null
+],
+"2673": [
+"Highland Ave @ Willow Ave",
+null,
+null
+],
+"2674": [
+"Highland Ave @ Cutter Ave",
+null,
+null
+],
+"2675": [
+"Highland Ave @ Willow Ave",
+null,
+null
+],
+"2676": [
+"Highland Ave @ Cherry St",
+null,
+null
+],
+"2677": [
+"Highland Ave @ Cedar St",
+null,
+null
+],
+"2678": [
+"Highland Ave @ Conwell St",
+null,
+null
+],
+"2679": [
+"Highland Ave @ Tower St",
+null,
+null
+],
+"2680": [
+"Highland Ave @ Lowell St",
+null,
+null
+],
+"2681": [
+"Highland Ave @ Benton Rd",
+null,
+null
+],
+"2682": [
+"Highland Ave @ Central St",
+null,
+null
+],
+"2683": [
+"Highland Ave @ Trull Ln",
+null,
+null
+],
+"2684": [
+"Highland Ave @ School St",
+null,
+null
+],
+"2686": [
+"Highland Ave @ Vinal Ave",
+null,
+null
+],
+"2687": [
+"Highland Ave @ Walnut St",
+null,
+null
+],
+"2688": [
+"Medford St @ Highland Ave",
+null,
+null
+],
+"2689": [
+"422 McGrath Hwy",
+null,
+null
+],
+"2695": [
+"Broadway opp Warner St - Powder House Sq",
+null,
+null
+],
+"2696": [
+"Broadway @ Bay State Ave",
+null,
+null
+],
+"2697": [
+"Broadway @ Josephine Ave - Ball Sq",
+null,
+null
+],
+"2698": [
+"Broadway @ Cedar St",
+null,
+null
+],
+"2699": [
+"Broadway @ Hinckley St - Magoun Sq",
+null,
+null
+],
+"2715": [
+"Broadway @ Belknap St",
+null,
+null
+],
+"2733": [
+"Broadway @ Medford St - Magoun Sq",
+null,
+null
+],
+"2734": [
+"Broadway @ William St",
+null,
+null
+],
+"2735": [
+"Broadway @ Alfred St",
+null,
+null
+],
+"2736": [
+"Broadway @ Boston Ave - Ball Sq",
+null,
+null
+],
+"2737": [
+"Broadway @ Pearson Rd",
+null,
+null
+],
+"2738": [
+"Broadway @ Warner St - Powder House Sq",
+null,
+null
+],
+"3113": [
+"Wilson Ave @ Bowdoin Ave",
+null,
+null
+],
+"3114": [
+"Wilson Ave @ Harvard St",
+null,
+null
+],
+"3115": [
+"Harvard St @ Hamilton Ave",
+null,
+null
+],
+"3177": [
+"Harvard St @ Hamilton Ave",
+null,
+null
+],
+"3178": [
+"Harvard St @ Wilson Ave",
+null,
+null
+],
+"3179": [
+"Wilson Ave @ Bowdoin St",
+null,
+null
+],
+"4512": [
+"American Legion Hwy @ Revere St",
+null,
+null
+],
+"5002": [
+"Salem St opp River St",
+null,
+null
+],
+"5012": [
+"College Ave @ Broadway",
+null,
+null
+],
+"5014": [
+"College Ave @ William St",
+null,
+null
+],
+"5015": [
+"College Ave @ Highland Ave",
+null,
+null
+],
+"5019": [
+"College Ave @ Francesca Ave",
+null,
+null
+],
+"5031": [
+"Main St @ High St",
+null,
+null
+],
+"5032": [
+"Main St @ Emerson St",
+null,
+null
+],
+"5034": [
+"George St @ Main St",
+null,
+null
+],
+"5035": [
+"55 George St opp Wedgemere Rd",
+null,
+null
+],
+"5036": [
+"George St @ Marston St",
+null,
+null
+],
+"5037": [
+"George St @ Winthrop St",
+null,
+null
+],
+"5038": [
+"George St @ Winthrop St",
+null,
+null
+],
+"5039": [
+"George St @ Wedgemere Rd",
+null,
+null
+],
+"5040": [
+"George St @ Main St",
+null,
+null
+],
+"5072": [
+"Malden Center",
+"place-mlmnl",
+"Malden Center"
+],
+"5290": [
+"Main St @ Summer St",
+null,
+null
+],
+"5317": [
+"160 Main St",
+null,
+null
+],
+"5319": [
+"Main St @ Mystic Ave",
+null,
+null
+],
+"5436": [
+"Lebanon St @ Salem St",
+null,
+null
+],
+"5450": [
+"Eagle St @ Lexington St",
+null,
+null
+],
+"5466": [
+"Lebanon St @ Salem St",
+null,
+null
+],
+"5665": [
+"Bennington St @ Neptune Rd",
+null,
+null
+],
+"5679": [
+"Chelsea St @ Eagle Sq",
+null,
+null
+],
+"5743": [
+"Meridian St @ Saratoga St",
+null,
+null
+],
+"5846": [
+"467 Chelsea St - Eagle Square",
+null,
+null
+],
+"5848": [
+"Bennington St @ Neptune Rd",
+null,
+null
+],
+"5849": [
+"Bennington St @ Chelsea St",
+null,
+null
+],
+"5898": [
+"Lexington St @ Prescott St",
+null,
+null
+],
+"5899": [
+"Lexington St @ Putnam St",
+null,
+null
+],
+"5900": [
+"Lexington St @ Brooks St",
+null,
+null
+],
+"5901": [
+"Lexington St @ Marion St",
+null,
+null
+],
+"5902": [
+"Lexington St @ Meridian St",
+null,
+null
+],
+"5903": [
+"Lexington St @ Marion St",
+null,
+null
+],
+"5904": [
+"Lexington St @ Brooks St",
+null,
+null
+],
+"5905": [
+"Lexington St @ Putnam St",
+null,
+null
+],
+"5906": [
+"Lexington St @ Prescott St",
+null,
+null
+],
+"5907": [
+"Lexington St @ Shelby St",
+null,
+null
+],
+"6537": [
+"Washington St @ Essex St",
+null,
+null
+],
+"6538": [
+"Essex St @ Atlantic Ave",
+null,
+null
+],
+"6555": [
+"Chinatown Gate",
+null,
+null
+],
+"6567": [
+"Washington St @ Essex St",
+null,
+null
+],
+"7827": [
+"Commonwealth Ave @ Islington Rd",
+null,
+null
+],
+"7828": [
+"Commonwealth Ave @ Marriott",
+null,
+null
+],
+"7829": [
+"Commonwealth Ave opp Marriott",
+null,
+null
+],
+"7830": [
+"Commonwealth Ave @ Islington Rd",
+null,
+null
+],
+"8279": [
+"Tremont St @ Boylston Station",
+null,
+null
+],
+"9025": [
+"Salem St @ Lebanon St",
+null,
+null
+],
+"9026": [
+"Salem St @ Rockwell St",
+null,
+null
+],
+"9060": [
+"Salem St @ Maplewood St",
+null,
+null
+],
+"12376": [
+"Winthrop St @ Orchard St",
+null,
+null
+],
+"12439": [
+"Prospect St @ Cambridge St",
+null,
+null
+],
+"12512": [
+"Prospect St @ Oak St",
+null,
+null
+],
+"14112": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"14118": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"14120": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"14121": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"14122": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"14123": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"14748": [
+"Lynn",
+"place-ER-0115",
+null
+],
+"15038": [
+"George St @ Burget Ave",
+null,
+null
+],
+"15058": [
+"3 Woodland Rd",
+null,
+null
+],
+"15651": [
+"Hillside Ave @ Crest Ave",
+null,
+null
+],
+"15796": [
+"Wonderland",
+"place-wondl",
+null
+],
+"15797": [
+"Wonderland",
+"place-wondl",
+null
+],
+"15798": [
+"Wonderland",
+"place-wondl",
+null
+],
+"15799": [
+"Wonderland",
+"place-wondl",
+null
+],
+"15800": [
+"Wonderland",
+"place-wondl",
+null
+],
+"21411": [
+"Winthrop St opp Orchard St",
+null,
+null
+],
+"30249": [
+"Northern Ave @ Tide St",
+null,
+null
+],
+"31257": [
+"Northern Ave @ Tide St",
+null,
+null
+],
+"36031": [
+"Hingham Shipyard @ Ferry Terminal",
+null,
+null
+],
+"36032": [
+"Hingham Shipyard @ Ferry Terminal",
+null,
+null
+],
+"37150": [
+"Salem",
+"place-ER-0168",
+null
+],
+"41031": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"45002": [
+"Medford Sq @ City Hall Parking lot",
+null,
+null
+],
+"49001": [
+"Temple Pl @ Washington St",
+null,
+null
+],
+"50021": [
+"Clippership Dr @ Riverside Towers",
+null,
+null
+],
+"56641": [
+"E Eagle St @ Chelsea St",
+null,
+null
+],
+"63241": [
+"37 Riverside Ave @ Medford Sq",
+null,
+null
+],
+"65541": [
+"Washington St @ Prospect St",
+null,
+null
+],
+"70006": [
+"Jackson Square",
+"place-jaksn",
+null
+],
+"70007": [
+"Jackson Square",
+"place-jaksn",
+null
+],
+"70010": [
+"Ruggles",
+"place-rugg",
+null
+],
+"70011": [
+"Ruggles",
+"place-rugg",
+null
+],
+"70022": [
+"State",
+"place-state",
+"State"
+],
+"70023": [
+"State",
+"place-state",
+null
+],
+"70036": [
+"Oak Grove",
+"place-ogmnl",
+"Oak Grove"
+],
+"70038": [
+"Bowdoin",
+"place-bomnl",
+null
+],
+"70039": [
+"Government Center",
+"place-gover",
+null
+],
+"70040": [
+"Government Center",
+"place-gover",
+null
+],
+"70041": [
+"State",
+"place-state",
+"State"
+],
+"70042": [
+"State",
+"place-state",
+"State"
+],
+"70043": [
+"Aquarium",
+"place-aqucl",
+null
+],
+"70044": [
+"Aquarium",
+"place-aqucl",
+null
+],
+"70045": [
+"Maverick",
+"place-mvbcl",
+null
+],
+"70046": [
+"Maverick",
+"place-mvbcl",
+null
+],
+"70047": [
+"Airport",
+"place-aport",
+null
+],
+"70048": [
+"Airport",
+"place-aport",
+null
+],
+"70049": [
+"Wood Island",
+"place-wimnl",
+null
+],
+"70050": [
+"Wood Island",
+"place-wimnl",
+null
+],
+"70051": [
+"Orient Heights",
+"place-orhte",
+null
+],
+"70052": [
+"Orient Heights",
+"place-orhte",
+null
+],
+"70059": [
+"Wonderland",
+"place-wondl",
+null
+],
+"70060": [
+"Wonderland",
+"place-wondl",
+null
+],
+"70061": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"70063": [
+"Davis",
+"place-davis",
+null
+],
+"70064": [
+"Davis",
+"place-davis",
+null
+],
+"70069": [
+"Central",
+"place-cntsq",
+null
+],
+"70072": [
+"Kendall/MIT",
+"place-knncl",
+null
+],
+"70074": [
+"Charles/MGH",
+"place-chmnl",
+null
+],
+"70079": [
+"South Station",
+"place-sstat",
+null
+],
+"70080": [
+"South Station",
+"place-sstat",
+null
+],
+"70081": [
+"Broadway",
+"place-brdwy",
+null
+],
+"70082": [
+"Broadway",
+"place-brdwy",
+null
+],
+"70083": [
+"Andrew",
+"place-andrw",
+null
+],
+"70087": [
+"Savin Hill",
+"place-shmnl",
+null
+],
+"70088": [
+"Savin Hill",
+"place-shmnl",
+null
+],
+"70093": [
+"Ashmont",
+"place-asmnl",
+null
+],
+"70103": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"70104": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"70105": [
+"Braintree",
+"place-brntn",
+null
+],
+"70160": [
+"Riverside",
+"place-river",
+null
+],
+"70161": [
+"Riverside",
+"place-river",
+null
+],
+"70213": [
+"Hawes Street",
+"place-hwsst",
+null
+],
+"70214": [
+"Hawes Street",
+"place-hwsst",
+null
+],
+"70215": [
+"Kent Street",
+"place-kntst",
+null
+],
+"70216": [
+"Kent Street",
+"place-kntst",
+null
+],
+"70224": [
+"Summit Avenue",
+"place-sumav",
+null
+],
+"70241": [
+"Symphony",
+"place-symcl",
+null
+],
+"70242": [
+"Symphony",
+"place-symcl",
+null
+],
+"70270": [
+"Central Avenue",
+"place-cenav",
+null
+],
+"70838": [
+"Bowdoin",
+"place-bomnl",
+null
+],
+"74611": [
+"South Station",
+"place-sstat",
+null
+],
+"74612": [
+"Courthouse",
+"place-crtst",
+null
+],
+"74616": [
+"Courthouse",
+"place-crtst",
+null
+],
+"74617": [
+"South Station",
+"place-sstat",
+null
+],
+"76124": [
+"Harvard",
+"place-harsq",
+null
+],
+"76127": [
+"Harvard",
+"place-harsq",
+null
+],
+"76128": [
+"Harvard",
+"place-harsq",
+null
+],
+"78219": [
+"Washington St @ Prospect St",
+null,
+null
+],
+"82033": [
+"156 Oak St",
+null,
+null
+],
+"84611": [
+"South Station",
+"place-sstat",
+null
+],
+"9070061": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"place-jaksn": [
+"Jackson Square",
+null,
+null
+],
+"Alewife-01": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"Alewife-02": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"door-alfcl-alewife": [
+"Alewife Path East",
+"place-alfcl",
+"Alewife"
+],
+"door-alfcl-alewifes": [
+"Alewife Path South",
+"place-alfcl",
+"Alewife"
+],
+"door-alfcl-cambridgepark": [
+"Cambridgepark Dr, Alewife Brook Pkwy",
+"place-alfcl",
+"Alewife"
+],
+"door-alfcl-pathbusway": [
+"Buses, Alewife Path",
+"place-alfcl",
+"Alewife"
+],
+"door-alfcl-russell": [
+"Russell Field",
+"place-alfcl",
+"Alewife"
+],
+"door-alfcl-steel": [
+"Steel Place, Alewife Brook Reserve",
+"place-alfcl",
+"Alewife"
+],
+"node-349-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-349-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-350-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-350-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-351-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-351-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-352-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-352-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-353-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-353-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-354-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-354-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-355-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-355-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-356-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-356-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-357-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-357-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-813-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-813-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-814-concourse": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-814-fifth": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-814-fourth": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-814-ground": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-814-second": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-814-third": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-815-concourse": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-815-fifth": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-815-fourth": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-815-ground": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-815-second": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-815-third": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-961-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-961-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-buswaynorthstairs-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-buswaynorthstairs-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-buswayplatform-middle": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-buswayramp-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-buswayramp-landing": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-buswayramp-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-buswayrampstairs-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-buswaysouthstairs-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-buswaysouthstairs-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-cambridgesidepickstairs-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-cambridgesideramp-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-cambridgesideramp-landing": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-cambridgesideramp-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-eaststairs-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-eaststairs-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-egaragestairs-fifth": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-egaragestairs-fourth": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-egaragestairs-second": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-egaragestairs-third": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-fifth": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-fourth": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-groundparkingstairs-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-groundparkingstairs-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-main-farepaid": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-main-fareunpaid": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-mainstairs-concourse": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-mainstairs-ground": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-mainstairs-second": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-pick": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-pickstairs-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-pickstairs-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-russell-farepaid": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-russell-fareunpaid": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-russellstairs-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-russellstairs-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-second": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-steelplramp-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-steelplramp-landing": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-steelplramp-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-steelplstairs-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-third": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-weststairs-bottom": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-weststairs-top": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-wgaragestairs-concourse": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-wgaragestairs-fifth": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-wgaragestairs-fourth": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-wgaragestairs-ground": [
+"Alewife",
+"place-alfcl",
+"Alewife"
+],
+"node-alfcl-wgaragestairs-second": [
+"Alewife",
+"place-alfcl",
+null
+],
+"node-alfcl-wgaragestairs-third": [
+"Alewife",
+"place-alfcl",
+null
+],
+"place-alfcl": [
+"Alewife",
+null,
+null
+],
+"FR-0253-01": [
+"South Acton",
+"place-FR-0253",
+null
+],
+"FR-0253-B": [
+"South Acton",
+"place-FR-0253",
+null
+],
+"place-FR-0253": [
+"South Acton",
+null,
+null
+],
+"door-crtst-north": [
+"2 | Seaport Blvd",
+"place-crtst",
+null
+],
+"place-crtst": [
+"Courthouse",
+null,
+null
+],
+"door-cntsq-ibmass": [
+"Mass Ave",
+"place-cntsq",
+null
+],
+"place-cntsq": [
+"Central",
+null,
+null
+],
+"WML-0442-CS": [
+"Worcester",
+"place-WML-0442",
+null
+],
+"place-WML-0442": [
+"Worcester",
+null,
+null
+],
+"place-rugg": [
+"Ruggles",
+null,
+null
+],
+"door-chmnl-main": [
+"Beacon Hill, Esplanade, Hospitals",
+"place-chmnl",
+null
+],
+"place-chmnl": [
+"Charles/MGH",
+null,
+null
+],
+"WML-0214": [
+"Framingham",
+"place-WML-0214",
+null
+],
+"WML-0214-01": [
+"Framingham",
+"place-WML-0214",
+null
+],
+"WML-0214-02": [
+"Framingham",
+"place-WML-0214",
+null
+],
+"place-WML-0214": [
+"Framingham",
+null,
+null
+],
+"place-bbsta": [
+"Back Bay",
+null,
+null
+],
+"NEC-2276": [
+"Back Bay",
+"place-bbsta",
+null
+],
+"NEC-2276-02": [
+"Back Bay",
+"place-bbsta",
+null
+],
+"door-cenav-ashmont": [
+"Central Ave (South)",
+"place-cenav",
+null
+],
+"door-cenav-mattapan": [
+"Central Ave (North), Neponset Trail",
+"place-cenav",
+null
+],
+"place-cenav": [
+"Central Avenue",
+null,
+null
+],
+"ER-0115": [
+"Lynn",
+"place-ER-0115",
+null
+],
+"ER-0115-01": [
+"Lynn",
+"place-ER-0115",
+null
+],
+"ER-0115-02": [
+"Lynn",
+"place-ER-0115",
+null
+],
+"place-ER-0115": [
+"Lynn",
+null,
+null
+],
+"WML-0025-05": [
+"Lansdowne",
+"place-WML-0025",
+null
+],
+"place-WML-0025": [
+"Lansdowne",
+null,
+null
+],
+"place-andrw": [
+"Andrew",
+null,
+null
+],
+"door-andrw-busway": [
+"Buses",
+"place-andrw",
+null
+],
+"FB-0230-S": [
+"Norfolk",
+"place-FB-0230",
+null
+],
+"FB-0275-S": [
+"Franklin",
+"place-FB-0275",
+null
+],
+"place-FB-0230": [
+"Norfolk",
+null,
+null
+],
+"place-FB-0275": [
+"Franklin",
+null,
+null
+],
+"FB-0191-S": [
+"Walpole",
+"place-FB-0191",
+null
+],
+"place-FB-0191": [
+"Walpole",
+null,
+null
+],
+"FB-0303-S": [
+"Forge Park/495",
+"place-FB-0303",
+null
+],
+"place-FB-0303": [
+"Forge Park/495",
+null,
+null
+],
+"FR-0301-01": [
+"Littleton/Route 495",
+"place-FR-0301",
+null
+],
+"FR-0301-02": [
+"Littleton/Route 495",
+"place-FR-0301",
+null
+],
+"place-FR-0301": [
+"Littleton/Route 495",
+null,
+null
+],
+"place-state": [
+"State",
+null,
+null
+],
+"door-state-devonshire": [
+"1 | Devonshire St",
+"place-state",
+null
+],
+"door-state-state": [
+"1 | State St",
+"place-state",
+null
+],
+"WML-0177-02": [
+"Natick Center",
+"place-WML-0177",
+null
+],
+"place-WML-0177": [
+"Natick Center",
+null,
+null
+],
+"NBM-0374": [
+"East Taunton",
+"place-NBM-0374",
+null
+],
+"NBM-0374-01": [
+"East Taunton",
+"place-NBM-0374",
+null
+],
+"NBM-0374-02": [
+"East Taunton",
+"place-NBM-0374",
+null
+],
+"place-NBM-0374": [
+"East Taunton",
+null,
+null
+],
+"place-hwsst": [
+"Hawes Street",
+null,
+null
+],
+"place-harsq": [
+"Harvard",
+null,
+null
+],
+"place-brntn": [
+"Braintree",
+null,
+null
+],
+"door-brdwy-main": [
+"Broadway",
+"place-brdwy",
+null
+],
+"place-brdwy": [
+"Broadway",
+null,
+null
+],
+"place-shmnl": [
+"Savin Hill",
+null,
+null
+],
+"NEC-2287": [
+"South Station",
+"place-sstat",
+null
+],
+"WML-0012-05": [
+"Back Bay",
+"place-bbsta",
+"Back Bay"
+],
+"WML-0035-02": [
+"Boston Landing",
+"place-WML-0035",
+null
+],
+"WML-0125-01": [
+"Wellesley Farms",
+"place-WML-0125",
+null
+],
+"WML-0125-02": [
+"Wellesley Farms",
+"place-WML-0125",
+null
+],
+"place-WML-0035": [
+"Boston Landing",
+null,
+null
+],
+"place-WML-0125": [
+"Wellesley Farms",
+null,
+null
+],
+"place-sstat": [
+"South Station",
+null,
+null
+],
+"NEC-2173-01": [
+"Route 128",
+"place-NEC-2173",
+null
+],
+"place-NEC-2173": [
+"Route 128",
+null,
+null
+],
+"NEC-2173-02": [
+"Route 128",
+"place-NEC-2173",
+null
+],
+"place-davis": [
+"Davis",
+null,
+null
+],
+"door-davis-busway": [
+"College Ave, Tufts University, Buses",
+"place-davis",
+null
+],
+"place-mlmnl": [
+"Malden Center",
+null,
+null
+],
+"WR-0045-S": [
+"Malden Center",
+"place-mlmnl",
+null
+],
+"NEC-2287-B": [
+"South Station - Atlantic Ave @ Summer St",
+"place-sstat",
+null
+],
+"door-bomnl-main": [
+"Cambridge St",
+"place-bomnl",
+null
+],
+"place-bomnl": [
+"Bowdoin",
+null,
+null
+],
+"WML-0135-01": [
+"Wellesley Hills",
+"place-WML-0135",
+null
+],
+"WML-0135-02": [
+"Wellesley Hills",
+"place-WML-0135",
+null
+],
+"WML-0147-01": [
+"Wellesley Square",
+"place-WML-0147",
+null
+],
+"WML-0147-02": [
+"Wellesley Square",
+"place-WML-0147",
+null
+],
+"WML-0177-01": [
+"Natick Center",
+"place-WML-0177",
+null
+],
+"WML-0199-01": [
+"West Natick",
+"place-WML-0199",
+"West Natick"
+],
+"WML-0199-02": [
+"West Natick",
+"place-WML-0199",
+"West Natick"
+],
+"place-WML-0135": [
+"Wellesley Hills",
+null,
+null
+],
+"place-WML-0147": [
+"Wellesley Square",
+null,
+null
+],
+"place-WML-0199": [
+"West Natick",
+null,
+null
+],
+"WML-0252": [
+"Ashland",
+"place-WML-0252",
+null
+],
+"WML-0252-01": [
+"Ashland",
+"place-WML-0252",
+null
+],
+"WML-0252-02": [
+"Ashland",
+"place-WML-0252",
+null
+],
+"WML-0252-B": [
+"Ashland - South Parking Lot",
+"place-WML-0252",
+null
+],
+"place-WML-0252": [
+"Ashland",
+null,
+null
+],
+"place-river": [
+"Riverside",
+null,
+null
+],
+"place-wondl": [
+"Wonderland",
+null,
+null
+],
+"place-ogmnl": [
+"Oak Grove",
+null,
+null
+],
+"WR-0053-S": [
+"Oak Grove",
+"place-ogmnl",
+null
+],
+"place-aport": [
+"Airport",
+null,
+null
+],
+"place-aqucl": [
+"Aquarium",
+null,
+null
+],
+"place-gover": [
+"Government Center",
+null,
+null
+],
+"place-mvbcl": [
+"Maverick",
+null,
+null
+],
+"place-wimnl": [
+"Wood Island",
+null,
+null
+],
+"place-orhte": [
+"Orient Heights",
+null,
+null
+],
+"door-mvbcl-square": [
+"Sumner St, Maverick Square",
+"place-mvbcl",
+null
+],
+"door-knncl-nbmain": [
+"Buses, Main St, Third St",
+"place-knncl",
+null
+],
+"place-knncl": [
+"Kendall/MIT",
+null,
+null
+],
+"door-qamnl-burgin": [
+"Burgin Parkway",
+"place-qamnl",
+"Quincy Adams"
+],
+"door-qamnl-centre": [
+"Centre Street",
+"place-qamnl",
+"Quincy Adams"
+],
+"door-qamnl-indep": [
+"Independence Avenue",
+"place-qamnl",
+"Quincy Adams"
+],
+"door-qamnl-pickup": [
+"Pick-up/Drop-off",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-344-bottom": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-344-top": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-345-bottom": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-345-top": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-346-bottom": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-346-top": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-347-bottom": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-347-top": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-348-bottom": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-348-top": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-736-bottom": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-736-top": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-805-bottom": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-805-top": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-806-fifth": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-806-fourth": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-806-ground": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-806-second": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-806-sixth": [
+"Quincy Adams",
+"place-qamnl",
+"Quincy Adams"
+],
+"node-806-third": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-807-fifth": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-807-fourth": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-807-ground": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-807-second": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-807-sixth": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-807-third": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-busway-centerdoor": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-busway-northdoor": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-busway-southdoor": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-farepaid": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-fareunpaid": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-fifth-lobby": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-fourth-lobby": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-ngaragestairs-fifth": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-ngaragestairs-fourth": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-ngaragestairs-ground": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-ngaragestairs-second": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-ngaragestairs-sixth": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-ngaragestairs-third": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-northstairs-bottom": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-northstairs-top": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-second-lobby": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-sgaragestairs-fifth": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-sgaragestairs-fourth": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-sgaragestairs-ground": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-sgaragestairs-second": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-sgaragestairs-sixth": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-sgaragestairs-third": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-sixth-lobby": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-southstairs-bottom": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-southstairs-top": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"node-qamnl-third-lobby": [
+"Quincy Adams",
+"place-qamnl",
+null
+],
+"place-qamnl": [
+"Quincy Adams",
+null,
+null
+],
+"door-state-cityhall": [
+"City Hall",
+"place-state",
+"State"
+],
+"ER-0168-B": [
+"Salem - Busway",
+"place-ER-0168",
+null
+],
+"ER-0168-S": [
+"Salem",
+"place-ER-0168",
+null
+],
+"place-ER-0168": [
+"Salem",
+null,
+null
+],
+"NEC-1891-01": [
+"Pawtucket/Central Falls",
+"place-NEC-1891",
+null
+],
+"NEC-1969-03": [
+"Attleboro",
+"place-NEC-1969",
+null
+],
+"NEC-2040-01": [
+"Mansfield",
+"place-NEC-2040",
+null
+],
+"NEC-2108-01": [
+"Sharon",
+"place-NEC-2108",
+null
+],
+"NEC-2139-01": [
+"Canton Junction",
+"place-NEC-2139",
+null
+],
+"NEC-2192-03": [
+"Readville",
+"place-DB-0095",
+null
+],
+"NEC-2203-03": [
+"Hyde Park",
+"place-NEC-2203",
+null
+],
+"NEC-2237-03": [
+"Forest Hills",
+"place-forhl",
+null
+],
+"NEC-2265": [
+"Ruggles",
+"place-rugg",
+"Ruggles"
+],
+"NEC-2265-03": [
+"Ruggles",
+"place-rugg",
+"Ruggles"
+],
+"NEC-2276-01": [
+"Back Bay",
+"place-bbsta",
+"Back Bay"
+],
+"NEC-2276-03": [
+"Back Bay",
+"place-bbsta",
+"Back Bay"
+],
+"SB-0150-04": [
+"Canton Junction",
+"place-NEC-2139",
+null
+],
+"place-DB-0095": [
+"Readville",
+null,
+null
+],
+"place-NEC-1891": [
+"Pawtucket/Central Falls",
+null,
+null
+],
+"place-NEC-1969": [
+"Attleboro",
+null,
+null
+],
+"place-NEC-2040": [
+"Mansfield",
+null,
+null
+],
+"place-NEC-2108": [
+"Sharon",
+null,
+null
+],
+"place-NEC-2139": [
+"Canton Junction",
+null,
+null
+],
+"place-NEC-2203": [
+"Hyde Park",
+null,
+null
+],
+"place-forhl": [
+"Forest Hills",
+null,
+null
+],
+"NEC-1851-03": [
+"Providence",
+"place-NEC-1851",
+null
+],
+"place-NEC-1851": [
+"Providence",
+null,
+null
+],
+"place-symcl": [
+"Symphony",
+null,
+null
+],
+"WR-0062-01": [
+"Wyoming Hill",
+"place-WR-0062",
+"Wyoming Hill"
+],
+"WR-0062-02": [
+"Wyoming Hill",
+"place-WR-0062",
+"Wyoming Hill"
+],
+"place-WR-0062": [
+"Wyoming Hill",
+null,
+null
+],
+"place-kntst": [
+"Kent Street",
+null,
+null
+],
+"Boat-Hingham": [
+"Hingham (Hewitts Cove)",
+null,
+null
+],
+"FB-0109-01": [
+"Endicott",
+"place-FB-0109",
+null
+],
+"FB-0109-02": [
+"Endicott",
+"place-FB-0109",
+null
+],
+"place-FB-0109": [
+"Endicott",
+null,
+null
+],
+"place-asmnl": [
+"Ashmont",
+null,
+null
+],
+"door-asmnl-matpn": [
+"Mattapan Line (Lobby)",
+"place-asmnl",
+null
+],
+"MM-0219-S": [
+"Campello",
+"place-MM-0219",
+null
+],
+"place-MM-0219": [
+"Campello",
+null,
+null
+],
+"place-sumav": [
+"Summit Avenue",
+null,
+null
+]
+}

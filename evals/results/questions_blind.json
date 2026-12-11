@@ -1,0 +1,449 @@
+{
+ "bm25 (retrieval only)": {
+  "all": {
+   "n": 40,
+   "exact": 0.175,
+   "precision": 0.41,
+   "recall": 0.608
+  },
+  "by_type": {
+   "ambiguous_station": {
+    "n": 2,
+    "exact": 0.0,
+    "precision": 0.2,
+    "recall": 1.0
+   },
+   "ambiguous_station_accessibility": {
+    "n": 1,
+    "exact": 0.0,
+    "precision": 0.2,
+    "recall": 1.0
+   },
+   "ferry_date": {
+    "n": 1,
+    "exact": 0.0,
+    "precision": 0.4,
+    "recall": 1.0
+   },
+   "ferry_today": {
+    "n": 1,
+    "exact": 0.0,
+    "precision": 0.4,
+    "recall": 1.0
+   },
+   "line_accessibility": {
+    "n": 1,
+    "exact": 0.0,
+    "precision": 0.2,
+    "recall": 0.083
+   },
+   "nickname_accessibility": {
+    "n": 1,
+    "exact": 0.0,
+    "precision": 0.4,
+    "recall": 0.4
+   },
+   "nickname_route": {
+    "n": 3,
+    "exact": 0.0,
+    "precision": 0.556,
+    "recall": 0.5
+   },
+   "nickname_route_today": {
+    "n": 1,
+    "exact": 0.0,
+    "precision": 1.0,
+    "recall": 0.3
+   },
+   "no_alerts": {
+    "n": 6,
+    "exact": 0.167,
+    "precision": 0.167,
+    "recall": 0.167
+   },
+   "no_alerts_date": {
+    "n": 1,
+    "exact": 0.0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "no_alerts_date_effect": {
+    "n": 1,
+    "exact": 0.0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "route_date": {
+    "n": 5,
+    "exact": 0.2,
+    "precision": 0.45,
+    "recall": 0.68
+   },
+   "route_date_effect": {
+    "n": 2,
+    "exact": 0.0,
+    "precision": 0.25,
+    "recall": 0.5
+   },
+   "route_general": {
+    "n": 1,
+    "exact": 0.0,
+    "precision": 0.5,
+    "recall": 0.125
+   },
+   "route_today_effect": {
+    "n": 2,
+    "exact": 0.5,
+    "precision": 0.75,
+    "recall": 1.0
+   },
+   "route_weekend": {
+    "n": 1,
+    "exact": 0.0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "station_accessibility": {
+    "n": 6,
+    "exact": 0.333,
+    "precision": 0.547,
+    "recall": 1.0
+   },
+   "station_date": {
+    "n": 1,
+    "exact": 0.0,
+    "precision": 0.2,
+    "recall": 1.0
+   },
+   "station_general": {
+    "n": 2,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "station_general_multiroute": {
+    "n": 1,
+    "exact": 0.0,
+    "precision": 0.5,
+    "recall": 0.5
+   }
+  },
+  "misses": [
+   "b000",
+   "b001",
+   "b002",
+   "b003",
+   "b004",
+   "b005",
+   "b007",
+   "b008",
+   "b010",
+   "b011",
+   "b013",
+   "b014",
+   "b016",
+   "b018",
+   "b019",
+   "b020",
+   "b021",
+   "b022",
+   "b023",
+   "b025",
+   "b026",
+   "b027",
+   "b028",
+   "b029",
+   "b030",
+   "b032",
+   "b033",
+   "b034",
+   "b035",
+   "b036",
+   "b037",
+   "b038",
+   "b039"
+  ]
+ },
+ "rules agent + tools": {
+  "all": {
+   "n": 40,
+   "exact": 0.6,
+   "precision": 0.679,
+   "recall": 0.662
+  },
+  "by_type": {
+   "ambiguous_station": {
+    "n": 2,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "ambiguous_station_accessibility": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "ferry_date": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "ferry_today": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "line_accessibility": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "nickname_accessibility": {
+    "n": 1,
+    "exact": 0.0,
+    "precision": 1.0,
+    "recall": 0.2
+   },
+   "nickname_route": {
+    "n": 3,
+    "exact": 0.0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "nickname_route_today": {
+    "n": 1,
+    "exact": 0.0,
+    "precision": 1.0,
+    "recall": 0.1
+   },
+   "no_alerts": {
+    "n": 6,
+    "exact": 0.833,
+    "precision": 0.833,
+    "recall": 0.833
+   },
+   "no_alerts_date": {
+    "n": 1,
+    "exact": 0.0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "no_alerts_date_effect": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "route_date": {
+    "n": 5,
+    "exact": 0.0,
+    "precision": 0.2,
+    "recall": 0.04
+   },
+   "route_date_effect": {
+    "n": 2,
+    "exact": 0.0,
+    "precision": 0.083,
+    "recall": 1.0
+   },
+   "route_general": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "route_today_effect": {
+    "n": 2,
+    "exact": 0.0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "route_weekend": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "station_accessibility": {
+    "n": 6,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "station_date": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "station_general": {
+    "n": 2,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "station_general_multiroute": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "misses": [
+   "b003",
+   "b004",
+   "b005",
+   "b006",
+   "b007",
+   "b013",
+   "b016",
+   "b017",
+   "b018",
+   "b019",
+   "b020",
+   "b025",
+   "b027",
+   "b031",
+   "b032",
+   "b038"
+  ]
+ },
+ "claude (preview)": {
+  "all": {
+   "n": 40,
+   "exact": 0.95,
+   "precision": 1.0,
+   "recall": 0.966
+  },
+  "by_type": {
+   "ambiguous_station": {
+    "n": 2,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "ambiguous_station_accessibility": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "ferry_date": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "ferry_today": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "line_accessibility": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "nickname_accessibility": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "nickname_route": {
+    "n": 3,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "nickname_route_today": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "no_alerts": {
+    "n": 6,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "no_alerts_date": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "no_alerts_date_effect": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "route_date": {
+    "n": 5,
+    "exact": 0.8,
+    "precision": 1.0,
+    "recall": 0.9
+   },
+   "route_date_effect": {
+    "n": 2,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "route_general": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "route_today_effect": {
+    "n": 2,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "route_weekend": {
+    "n": 1,
+    "exact": 0.0,
+    "precision": 1.0,
+    "recall": 0.143
+   },
+   "station_accessibility": {
+    "n": 6,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "station_date": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "station_general": {
+    "n": 2,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "station_general_multiroute": {
+    "n": 1,
+    "exact": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "misses": [
+   "b002",
+   "b025"
+  ]
+ }
+}
