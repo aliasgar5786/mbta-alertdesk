@@ -100,12 +100,13 @@ TOOL_SPECS = [
          "route": {"type": "string", "description": "Route id or name, e.g. '211', 'Red', 'CR-Fitchburg'"},
          "station": {"type": "string", "description": "Station or stop name, e.g. 'Alewife'"},
          "effect": {"type": "string", "description": "MBTA effect code, e.g. DETOUR, DELAY, ELEVATOR_CLOSURE"},
-         "mode": {"type": "string", "enum": list(MODES.values())},
+         "mode": {"type": "string", "enum": list(MODES.values()), "description": "Transit mode to limit to"},
          "active_on": {"type": "string", "description": "YYYY-MM-DD; only alerts active that day"},
-         "accessibility_only": {"type": "boolean"}}}},
-    {"name": "get_alert", "description": "Full text of one alert.", "input_schema": {"type": "object", "properties": {"alert_id": {"type": "string"}}, "required": ["alert_id"]}},
+         "accessibility_only": {"type": "boolean", "description": "True for only elevator, escalator and accessibility alerts"}}}},
+    {"name": "get_alert", "description": "Full text of one alert: header, description, effect, cause, active periods and affected routes and stops. Returns an error if the id is unknown.",
+     "input_schema": {"type": "object", "properties": {"alert_id": {"type": "string", "description": "Alert id from search_alerts, e.g. '1001814'"}}, "required": ["alert_id"]}},
     {"name": "service_digest", "description": "Counts by mode and effect plus the 5 most severe alerts.",
-     "input_schema": {"type": "object", "properties": {"mode": {"type": "string", "enum": list(MODES.values())}}}},
+     "input_schema": {"type": "object", "properties": {"mode": {"type": "string", "enum": list(MODES.values()), "description": "Limit to one transit mode"}}}},
 ]
 SYSTEM = (f"You answer questions about MBTA service disruptions for customer-support staff. Today is Friday {SNAPSHOT_DATE} (Boston time). "
           "Use the tools; never answer from memory. Cite every alert you rely on as [alert_id]. If no alert matches, "

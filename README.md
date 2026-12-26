@@ -74,6 +74,10 @@ The same four tools back the MCP server (`python -m alertdesk.mcp_server`, for C
 the rules agent and the Claude agent. Configuration (`config.yaml`) names the data source, the webhook environment
 variable and the post channels; secrets stay in environment variables.
 
+## Tool definitions
+
+Dec 2026: every tool parameter now has a description with an example, and `get_alert` says what it returns. A tool-spec linter I wrote later (agent-tool-lint) had flagged 12 error-level gaps in the MCP server and 5 in the Claude tool specs; both are now at 0. Tool behavior is unchanged and the eval was not rerun.
+
 ## Run it
 
 ```bash
